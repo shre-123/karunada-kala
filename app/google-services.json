@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252503627495",
+    "project_id": "karunadakala-d7a29",
+    "storage_bucket": "karunadakala-d7a29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252503627495:android:5b6cc81caa3c7c9c98f442",
+        "android_client_info": {
+          "package_name": "com.example.karunadakala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRi4MlKwMaEjaDPmPECUvoD_Epu_UKFBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
